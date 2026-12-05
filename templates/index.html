@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cotton Leaf Disease Classifier</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main class="card">
+  <h1>Cotton Leaf Disease Classifier</h1>
+  <p>Upload a photo of a cotton leaf. The tool extracts 227 colour, texture and shape features and predicts the disease class with a RandomForest model (held-out test accuracy 0.9191, n = 173).</p>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  <form action="/predict" method="post" enctype="multipart/form-data">
+    <input type="file" name="image" accept="image/png, image/jpeg" required>
+    <button type="submit">Classify leaf</button>
+  </form>
+  <h2>Please note</h2>
+  <ul>
+    <li>The training labels are noisy: about 200 of the 1,149 clean training images carry an arbitrary alphabetically-first label (the same photo appears under two disease labels), so no prediction on this data can beat the label-noise ceiling.</li>
+    <li>Weakest class: Bacterial Blight, recall 0.7241 on the held-out test set.</li>
+    <li>This is a research demo, not a clinical or agronomic diagnostic. Photos in the training set come from a single site.</li>
+  </ul>
+</main>
+</body>
+</html>
