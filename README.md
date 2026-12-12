@@ -65,3 +65,9 @@ the first request takes a few seconds while the model loads.
   set.
 - This is a research demo, not a clinical or agronomic diagnostic.
   Photos in the training set come from a single site.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
